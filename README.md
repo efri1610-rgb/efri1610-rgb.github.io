@@ -1,4 +1,4 @@
-## ¡Hola! Soy Eva Plana Obispo 👋
+
 **Especialista en Logística y Retail (+20 años de experiencia) | Analista de Datos (Power BI, SQL, Python y Excel Avanzado)**
 
 Combino más de dos décadas de experiencia operativa en gestión logística y retail con herramientas modernas de Business Intelligence y Machine Learning para transformar datos en decisiones rentables.
