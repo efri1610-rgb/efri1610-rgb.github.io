@@ -14,26 +14,38 @@ Combino más de dos décadas de experiencia operativa en gestión logística y r
 * **Herramientas:** `SQL` · `Python` · `Power BI`
 * 👉 **[Ver código y metodología en GitHub](https://github.com/efri1610-rgb/analisis-stock-mermas-retail)**
 
+![dashboard_powerbi](https://github.com/efri1610-rgb/analisis-stock-mermas-retail/blob/main/dashboard_powerbi.png?raw=true)
+
+ 
 #### 2. Predicción de Demanda Diaria con Machine Learning
 * **Problema de negocio:** Anticipar la demanda diaria en retail para optimizar niveles de stock en el Mercado de las Especias.
 * **Resultado clave:** Modelo entrenado comparando Random Forest vs. Regresión Lineal, logrando un **R² del 92,4%** de precisión.
 * **Herramientas:** `Python` · `Scikit-Learn` · `Jupyter Notebook`
 * 👉 **[Ver notebook y análisis en GitHub](https://github.com/efri1610-rgb/reto-4-ia-prediccion-ventas-retail)**
 
+![Predicciones_Reto4_EvaPlanaObispo](https://github.com/efri1610-rgb/reto-4-ia-prediccion-ventas-retail/blob/main/assets/Predicciones_Reto4_EvaPlanaObispo.png?raw=true)
+
+
 #### 3. Business Analytics en Retail: Ventas y Rentabilidad en Supermercado
 * **Problema de negocio:** Análisis integral de márgenes, rotación y rentabilidad por categorías mediante limpieza de datos y creación de variables.
 * **Herramientas:** `ETL` · `Feature Engineering` · `Power BI`
 * 👉 **[Ver proyecto completo en GitHub](https://github.com/efri1610-rgb/reto3-business-analytics-supermercado)**
+
+![Dashboard](https://github.com/efri1610-rgb/reto3-business-analytics-supermercado/blob/main/assets/Dashboard.png?raw=true)
 
 #### 4. Análisis de Cadena de Suministro Global (Supply Chain)
 * **Problema de negocio:** Detección de cuellos de botella y evaluación de tiempos de entrega en operaciones logísticas internacionales.
 * **Herramientas:** `Business Intelligence` · `Power BI`
 * 👉 **[Ver dashboard y documentación en GitHub](https://github.com/efri1610-rgb/reto-2-powerbi-cadena-suministro)**
 
+![dashboard_principal](https://github.com/efri1610-rgb/reto-2-powerbi-cadena-suministro/blob/main/assets/dashboard_principal.png?raw=true)
+
 #### 5. Análisis Histórico del Mercado de las Especias (1993–2023)
 * **Problema de negocio:** Estudio de evolución de exportaciones, operaciones y rentabilidad comercial a lo largo de 30 años.
 * **Herramientas:** `Power BI` · `Análisis de Datos`
 * 👉 **[Ver dashboard interactivo en GitHub](https://github.com/efri1610-rgb/reto-1-powerbi-mercado-especias)**
+
+![dashboard_principal](https://github.com/efri1610-rgb/reto-1-powerbi-mercado-especias/blob/main/assets/dashboard_principal.png?raw=true)
 
 ---
 
