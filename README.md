@@ -52,7 +52,9 @@ Combino más de dos décadas de experiencia operativa en gestión logística y r
 * **Solución técnica:** Despliegue de clúster en Google Cloud Dataproc, ingesta en HDFS, análisis con Apache Hive (tablas particionadas) y scripts MapReduce en Python con *Combiners*.
 * **Herramientas:** `Hadoop` · `Apache Hive` · `Python (MapReduce)` · `Google Cloud Dataproc` · `SQL`
 * 👉 **[Ver código y arquitectura en GitHub](https://github.com/efri1610-rgb/reto-5-bigdata-hadoop-retail)**
-<img width="971" height="253" alt="Resumen Ejecutivo Reto 5" src="https://github.com/user-attachments/assets/0a56745a-7532-4a9b-9c35-1d8aa3d0017e" />
+
+![resumen](https://github.com/efri1610-rgb/reto-5-bigdata-hadoop-retail/blob/main/assets/resumen.png?raw=true)
+
 
 
 ---
