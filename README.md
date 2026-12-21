@@ -48,17 +48,18 @@ Combino más de dos décadas de experiencia operativa en gestión logística y r
 ![dashboard_principal](https://github.com/efri1610-rgb/reto-1-powerbi-mercado-especias/blob/main/assets/dashboard_principal.png?raw=true)
 
 #### 6. Big Data en Retail: Procesamiento Masivo con Hadoop, Hive y MapReduce
+* **Problema de negocio:** Procesamiento escalable de grandes volúmenes de transacciones retail y optimización de tiempos de consulta en entornos distribuidos.
+* **Solución técnica:** Despliegue de clúster en Google Cloud Dataproc, ingesta en HDFS, análisis con Apache Hive (tablas particionadas) y scripts MapReduce en Python con *Combiners*.
+* **Herramientas:** `Hadoop` · `Apache Hive` · `Python (MapReduce)` · `Google Cloud Dataproc` · `SQL`
+* 👉 **[Ver código y arquitectura en GitHub](https://github.com)**
 
-- **Problema de negocio:** Procesamiento escalable de grandes volúmenes de transacciones retail y optimización de tiempos de consulta en entornos distribuidos.
-- **Solución técnica:** Despliegue de clúster en Google Cloud Dataproc, ingesta en HDFS, análisis con Apache Hive (tablas particionadas) y scripts MapReduce en Python con *Combiners*.
-- **Herramientas:** Hadoop · Apache Hive · Python (MapReduce) · Google Cloud Dataproc · SQL
-- 👉 **[Ver código y arquitectura en GitHub](https://github.com/efri1610-rgb/reto-5-bigdata-hadoop-retail)**
 ![Resumen Ejecutivo Reto 5](https://github.com)
-
 
 ---
 
-### 🛠️ Stack Tecnológico y Competencias
+### 🛠 Stack Tecnológico y Competencias
 * **Visualización y BI:** Power BI (DAX, Power Query, Modelado de datos), Excel Avanzado.
 * **Programación y Bases de Datos:** SQL, Python (Pandas, NumPy, Scikit-Learn).
+* **Big Data & Cloud:** Hadoop, HDFS, Apache Hive, MapReduce, Google Cloud Dataproc.
 * **Dominio de Negocio:** Gestión de Cadena de Suministro, Control de Inventarios, Logística, KPIs de Retail.
+
