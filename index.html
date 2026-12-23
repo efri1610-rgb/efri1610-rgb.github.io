@@ -307,107 +307,39 @@
     </header>
 
     <!-- INDICADORES CLAVE -->
-           <section class="projects-grid">
+         <section class="projects-grid" id="grid-proyectos"></section>
 
-      <!-- Proyecto 1 -->
+<footer>Eva Plana Obispo · Cambrils, Tarragona</footer>
+</div>
+
+<script>
+  const u = "efri1610-rgb";
+  const h = "https://github.com" + "/" + u + "/";
+
+  const lista = [
+    ["Retail", "Stock y Mermas", "Automatización con SQL, Python y Power BI.", "Control de roturas", "analisis-stock-mermas-retail"],
+    ["IA & ML", "Predicción Demanda", "Random Forest frente a Regresión Lineal.", "Precisión R² 92,4%", "reto-4-ia-prediccion-ventas-retail"],
+    ["Analytics", "Rentabilidad Retail", "Proceso ETL y márgenes por categoría.", "Rotación y margen", "reto3-business-analytics-supermercado"],
+    ["Logística", "Cadena Suministro", "Tiempos de entrega y cuellos de botella.", "Optimización Lead Time", "reto-2-powerbi-cadena-suministro"],
+    ["Big Data", "Datos Masivos", "Clúster en la nube con Hadoop y Hive.", "Google Cloud Dataproc", "reto-5-bigdata-hadoop-retail"],
+    ["Comercio", "Mercado Especias", "Serie histórica de 30 años en Power BI.", "Datos 1993 a 2023", "reto-1-powerbi-mercado-especias"]
+  ];
+
+  const contenedor = document.getElementById("grid-proyectos");
+  lista.forEach(p => {
+    contenedor.innerHTML += `
       <article class="project-card">
         <div class="project-body">
-          <span class="project-tag">Retail & Automatización</span>
-          <h3>Sistema de Control de Stock y Mermas</h3>
-          <p>Optimización del inventario y reducción de pérdidas operativas mediante alertas y reposición automatizada.</p>
-          <div class="metric-highlight">Impacto: Control preventivo de roturas y mermas</div>
-          <div class="tech-pills">
-            <span class="pill">SQL</span><span class="pill">Python</span><span class="pill">Power BI</span>
-          </div>
-          <a id="link-1" target="_blank" class="project-link">Ver repositorio y código →</a>
+          <span class="project-tag">${p[0]}</span>
+          <h3>${p[1]}</h3>
+          <p>${p[2]}</p>
+          <div class="metric-highlight">${p[3]}</div>
+          <a href="${h + p[4]}" target="_blank" class="project-link">Ver proyecto →</a>
         </div>
-      </article>
-
-      <!-- Proyecto 2 -->
-      <article class="project-card">
-        <div class="project-body">
-          <span class="project-tag">Machine Learning</span>
-          <h3>Predicción de Demanda Diaria en Retail</h3>
-          <p>Modelado predictivo comparando algoritmos de Random Forest frente a Regresión Lineal para ajustar compras.</p>
-          <div class="metric-highlight">Resultado: Precisión R² del 92,4% en validación</div>
-          <div class="tech-pills">
-            <span class="pill">Python</span><span class="pill">Scikit-Learn</span><span class="pill">Jupyter</span>
-          </div>
-          <a id="link-2" target="_blank" class="project-link">Ver notebook y análisis →</a>
-        </div>
-      </article>
-
-      <!-- Proyecto 3 -->
-      <article class="project-card">
-        <div class="project-body">
-          <span class="project-tag">Business Analytics</span>
-          <h3>Ventas y Rentabilidad en Supermercado</h3>
-          <p>Proceso ETL, ingeniería de variables y análisis de márgenes por familia de producto en entorno retail.</p>
-          <div class="metric-highlight">Enfoque: Rotación de catálogo y margen neto</div>
-          <div class="tech-pills">
-            <span class="pill">ETL</span><span class="pill">Power BI</span><span class="pill">DAX</span>
-          </div>
-          <a id="link-3" target="_blank" class="project-link">Ver proyecto completo →</a>
-        </div>
-      </article>
-
-      <!-- Proyecto 4 -->
-      <article class="project-card">
-        <div class="project-body">
-          <span class="project-tag">Supply Chain</span>
-          <h3>Cadena de Suministro Global</h3>
-          <p>Análisis integral de tiempos de entrega, cumplimiento de proveedores y detección de cuellos de botella.</p>
-          <div class="metric-highlight">KPI: Optimización de Lead Time logístico</div>
-          <div class="tech-pills">
-            <span class="pill">Power BI</span><span class="pill">Logística</span><span class="pill">KPIs</span>
-          </div>
-          <a id="link-4" target="_blank" class="project-link">Ver dashboard y datos →</a>
-        </div>
-      </article>
-
-      <!-- Proyecto 5 -->
-      <article class="project-card">
-        <div class="project-body">
-          <span class="project-tag">Big Data & Cloud</span>
-          <h3>Procesamiento Masivo de Datos Retail</h3>
-          <p>Arquitectura distribuida para análisis de grandes volúmenes transaccionales en la nube.</p>
-          <div class="metric-highlight">Entorno: Google Cloud Dataproc</div>
-          <div class="tech-pills">
-            <span class="pill">Hadoop</span><span class="pill">Apache Hive</span><span class="pill">MapReduce</span>
-          </div>
-          <a id="link-5" target="_blank" class="project-link">Ver arquitectura →</a>
-        </div>
-      </article>
-
-      <!-- Proyecto 6 -->
-      <article class="project-card">
-        <div class="project-body">
-          <span class="project-tag">Comercio Exterior</span>
-          <h3>Mercado de las Especias (1993–2023)</h3>
-          <p>Análisis histórico de 30 años de exportaciones, rentabilidad y evolución de precios internacionales.</p>
-          <div class="metric-highlight">Serie histórica: 3 décadas de datos</div>
-          <div class="tech-pills">
-            <span class="pill">Power BI</span><span class="pill">Power Query</span><span class="pill">Modelado</span>
-          </div>
-          <a id="link-6" target="_blank" class="project-link">Ver informe histórico →</a>
-        </div>
-      </article>
-
-    </section>
-
-    <footer>Eva Plana Obispo · Cambrils, Tarragona · Logística, Retail y Análisis de Datos</footer>
-  </div>
-
-  <script>
-    const user = "efri1610-rgb";
-    const base = "https://github.com" + user + "/";
-    document.getElementById("link-1").href = base + "analisis-stock-mermas-retail";
-    document.getElementById("link-2").href = base + "reto-4-ia-prediccion-ventas-retail";
-    document.getElementById("link-3").href = base + "reto3-business-analytics-supermercado";
-    document.getElementById("link-4").href = base + "reto-2-powerbi-cadena-suministro";
-    document.getElementById("link-5").href = base + "reto-5-bigdata-hadoop-retail";
-    document.getElementById("link-6").href = base + "reto-1-powerbi-mercado-especias";
-  </script>
+      </article>`;
+  });
+</script>
 </body>
 </html>
+
 
