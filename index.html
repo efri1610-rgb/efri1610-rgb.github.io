@@ -307,39 +307,72 @@
     </header>
 
     <!-- INDICADORES CLAVE -->
-         <section class="projects-grid" id="grid-proyectos"></section>
+         <section class="projects-grid">
+
+  <article class="project-card">
+    <div class="project-body">
+      <span class="project-tag">Retail & Automatización</span>
+      <h3>Control de Stock y Mermas</h3>
+      <p>Optimización de inventario y reducción de pérdidas mediante reposición automatizada con SQL, Python y Power BI.</p>
+      <div class="metric-highlight">Impacto: Control preventivo de roturas</div>
+      <a href="/analisis-stock-mermas-retail" class="project-link">Ver proyecto →</a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <div class="project-body">
+      <span class="project-tag">Machine Learning</span>
+      <h3>Predicción de Demanda Diaria</h3>
+      <p>Modelado predictivo comparando Random Forest frente a Regresión Lineal para ajustar compras en retail.</p>
+      <div class="metric-highlight">Precisión: R² del 92,4% en validación</div>
+      <a href="/reto-4-ia-prediccion-ventas-retail" class="project-link">Ver proyecto →</a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <div class="project-body">
+      <span class="project-tag">Business Analytics</span>
+      <h3>Ventas y Rentabilidad Supermercado</h3>
+      <p>Proceso ETL, ingeniería de variables y análisis de márgenes por familia de producto.</p>
+      <div class="metric-highlight">Enfoque: Rotación y margen neto</div>
+      <a href="/reto3-business-analytics-supermercado" class="project-link">Ver proyecto →</a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <div class="project-body">
+      <span class="project-tag">Supply Chain</span>
+      <h3>Cadena de Suministro Global</h3>
+      <p>Análisis de tiempos de entrega, cumplimiento de proveedores y detección de cuellos de botella.</p>
+      <div class="metric-highlight">KPI: Optimización de Lead Time</div>
+      <a href="/reto-2-powerbi-cadena-suministro" class="project-link">Ver proyecto →</a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <div class="project-body">
+      <span class="project-tag">Big Data & Cloud</span>
+      <h3>Procesamiento Masivo Retail</h3>
+      <p>Arquitectura distribuida para análisis de grandes volúmenes transaccionales con Hadoop, Hive y MapReduce.</p>
+      <div class="metric-highlight">Entorno: Google Cloud Dataproc</div>
+      <a href="/reto-5-bigdata-hadoop-retail" class="project-link">Ver proyecto →</a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <div class="project-body">
+      <span class="project-tag">Comercio Exterior</span>
+      <h3>Mercado de las Especias (1993–2023)</h3>
+      <p>Análisis histórico de 30 años de exportaciones, rentabilidad y evolución de precios internacionales.</p>
+      <div class="metric-highlight">Serie histórica: 3 décadas de datos</div>
+      <a href="/reto-1-powerbi-mercado-especias" class="project-link">Ver proyecto →</a>
+    </div>
+  </article>
+
+</section>
 
 <footer>Eva Plana Obispo · Cambrils, Tarragona</footer>
 </div>
-
-<script>
-  const u = "efri1610-rgb";
-  const h = "https://github.com" + "/" + u + "/";
-
-  const lista = [
-    ["Retail", "Stock y Mermas", "Automatización con SQL, Python y Power BI.", "Control de roturas", "analisis-stock-mermas-retail"],
-    ["IA & ML", "Predicción Demanda", "Random Forest frente a Regresión Lineal.", "Precisión R² 92,4%", "reto-4-ia-prediccion-ventas-retail"],
-    ["Analytics", "Rentabilidad Retail", "Proceso ETL y márgenes por categoría.", "Rotación y margen", "reto3-business-analytics-supermercado"],
-    ["Logística", "Cadena Suministro", "Tiempos de entrega y cuellos de botella.", "Optimización Lead Time", "reto-2-powerbi-cadena-suministro"],
-    ["Big Data", "Datos Masivos", "Clúster en la nube con Hadoop y Hive.", "Google Cloud Dataproc", "reto-5-bigdata-hadoop-retail"],
-    ["Comercio", "Mercado Especias", "Serie histórica de 30 años en Power BI.", "Datos 1993 a 2023", "reto-1-powerbi-mercado-especias"]
-  ];
-
-  const contenedor = document.getElementById("grid-proyectos");
-  lista.forEach(p => {
-    contenedor.innerHTML += `
-      <article class="project-card">
-        <div class="project-body">
-          <span class="project-tag">${p[0]}</span>
-          <h3>${p[1]}</h3>
-          <p>${p[2]}</p>
-          <div class="metric-highlight">${p[3]}</div>
-          <a href="${h + p[4]}" target="_blank" class="project-link">Ver proyecto →</a>
-        </div>
-      </article>`;
-  });
-</script>
 </body>
 </html>
-
 
