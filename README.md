@@ -61,7 +61,7 @@ Combino más de dos décadas de experiencia operativa en gestión logística y r
 * **Herramientas:** `Hevo Data` · `Neon (PostgreSQL)` · `SQL` · `Power BI` · `DAX`
 * 👉 **[Ver arquitectura y dashboard en GitHub](https://github.com/efri1610-rgb/reto-7-etl-hevo-neon-powerbi)**
 
-![dashboard reto 7](https://github.com/efri1610-rgb/reto-7-etl-hevo-neon-powerbi/blob/main/assets/dashboard.png?raw=true)
+![dashboard reto 7](https://github.com/efri1610-rgb/reto-7-etl-hevo-neon-powerbi/blob/main/assets/dashboard%20reto%207.png?raw=true)
 
 
 ---
