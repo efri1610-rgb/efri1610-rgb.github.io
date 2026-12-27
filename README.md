@@ -7,7 +7,7 @@ Combino más de dos décadas de experiencia operativa en gestión logística y r
 
 ---
 
-### 📊 Proyectos Destacados
+###  Proyectos Destacados
 
 #### 1. Sistema de Control de Stock, Mermas y Automatización de Pedidos
 * **Problema de negocio:** Optimización del inventario y reducción de pérdidas (mermas) en el sector retail mediante reposición automatizada.
@@ -55,6 +55,13 @@ Combino más de dos décadas de experiencia operativa en gestión logística y r
 
 ![resumen](https://github.com/efri1610-rgb/reto-5-bigdata-hadoop-retail/blob/main/assets/resumen.png?raw=true)
 
+#### 7. Pipeline ETL End-to-End y Análisis Macroeconómico de Inventarios
+* **Problema de negocio:** Integración automatizada de fuentes SQL para analizar la evolución de los inventarios comerciales por sector CNAE y su comportamiento frente al crecimiento del PIB en España (2013–2026).
+* **Solución técnica:** Orquestación de 3 pipelines activos en Hevo Data con limpieza y ponderación en flujo, almacenamiento en Neon (PostgreSQL serverless) y modelado analítico en Power BI.
+* **Herramientas:** `Hevo Data` · `Neon (PostgreSQL)` · `SQL` · `Power BI` · `DAX`
+* 👉 **[Ver arquitectura y dashboard en GitHub](https://github.com/efri1610-rgb/reto-7-etl-hevo-neon-powerbi)**
+
+![dashboard reto 7](https://github.com/efri1610-rgb/reto-7-etl-hevo-neon-powerbi/blob/main/assets/dashboard.png?raw=true)
 
 
 ---
