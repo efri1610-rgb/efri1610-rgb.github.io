@@ -63,6 +63,13 @@ Combino más de dos décadas de experiencia operativa en gestión logística y r
 
 ![dashboard reto 7](https://github.com/efri1610-rgb/reto-7-etl-hevo-neon-powerbi/blob/main/assets/dashboard%20reto%207.png?raw=true)
 
+#### 8. Minería de Datos y Modelado Predictivo en Retail
+* **Problema de negocio:** Identificar patrones de comportamiento de compra y anticipar el nivel de gasto y facturación en supermercados a partir de 1.000 transacciones reales para diseñar estrategias de fidelización y venta cruzada.
+* **Solución técnica:** Segmentación no supervisada mediante **K-Means** (*k* = 3 perfiles de cliente), clasificación de nivel de ticket con **Árbol de Decisión** (**87,50 % de exactitud**) y estimación de ingresos con **Regresión Lineal Múltiple** (**R² = 90,43 %**).
+* **Herramientas:** `Python` · `Scikit-Learn` · `Pandas` · `NumPy` · `Matplotlib` · `Seaborn`
+* 👉 **[Ver código, modelos e informes en GitHub](https://github.com/efri1610-rgb/reto-8-datamining-supermercado)**
+
+![analisis exploratorio reto 8](https://github.com/efri1610-rgb/reto-8-datamining-supermercado/blob/main/entregables/03_analisis_exploratorio_EDA.png?raw=true)
 
 ---
 
